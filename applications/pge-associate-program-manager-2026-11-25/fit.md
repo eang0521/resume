@@ -1,6 +1,6 @@
 # Fit analysis — PG&E Associate, Program Manager (private; not for the employer)
 
-**Verdict: Moderate.** The degree minimum is met and the generic "desired" traits (communication, organization, Excel/Word/PowerPoint, learning quickly, team work) are well supported. The weaker spots are that you have no program-management title or coursework, and most of the listed duties (vendor management, budgets and forecasts, policies and procedures) are not on your profile. The role is entry level ("limited scope and complexity," "assists other Program Managers"), so the bar is low, but expect competition from applicants with PM or utility experience.
+**Verdict: Moderate.** The degree minimum is met and the generic "desired" traits (communication, organization, Excel/Word/PowerPoint, learning quickly, team work) are well supported. NorthCreek Church (managed 30+ volunteers leading 150+ students, documented events for repeatability, trained student leaders) is your strongest program-management evidence and is now featured. The weaker spots are that you have no program-management title or coursework, and some listed duties (vendor management, budgets and forecasts, policies and procedures) are not on your profile. The role is entry level ("limited scope and complexity," "assists other Program Managers"), so the bar is low, but expect competition from applicants with PM or utility experience.
 
 ## Minimum qualification
 | Requirement | Status | Evidence |
@@ -10,13 +10,13 @@
 ## Desired qualifications
 | Desired | Status | Evidence |
 |---|---|---|
-| Prior related experience | Partial | Minthril (client-facing consulting, part-time), plus internships. Nothing with a program or project manager title |
-| Basic knowledge of Program Management | Gap / Partial | No PM coursework or certification on profile. Closest: Minthril delay-risk alerts, Quick Draw (organizing competitions), Ticket to Ride AI (directed a multi-part project) |
-| Ability to work in a team environment | Met | Awe & Reverence (partnered with founder), Rooted Software, Chick-fil-A, remote collaboration |
+| Prior related experience | Partial | NorthCreek Church (Junior High Resident, Sep 2023 – Sep 2024), Minthril (client-facing consulting, part-time), plus internships. Nothing with a program or project manager title |
+| Basic knowledge of Program Management | Partial | No PM coursework or certification on profile. Evidence: NorthCreek (managed a 30+ volunteer team and organized youth events with documentation for scalability and repeatability), Minthril alert systems, Ticket to Ride AI (directed a multi-part project) |
+| Ability to work in a team environment | Met | NorthCreek (led a 30+ volunteer team), Awe & Reverence (partnered with founder), Rooted Software, Chick-fil-A (trained and mentored new hires) |
 | Assess and recommend solutions for routine projects | Met | Minthril: assessed delay risks and streamlined production plans (90% cut in processing time) |
 | General technical knowledge | Met | Python, SQL, R, Excel/VBA, Tableau, web development |
 | Learn new concepts quickly | Met | Self-directed projects (Quick Draw, Ticket to Ride AI), a new tool stack at each role |
-| Organizational skills | Partial | Shows up indirectly (scoping features, multi-source pipelines); no direct claim on profile beyond that |
+| Organizational skills | Met | NorthCreek event organization and documentation for 150+ students; Chick-fil-A rush periods; Quick Draw |
 | Verbal and written communication | Met | Client-facing at Minthril, founder-facing at Awe & Reverence, cover letter |
 | Microsoft Word, Excel, PowerPoint | Met | Excel pivot tables, VBA, dashboards; Word and PowerPoint on profile |
 | Microsoft Access, Visio | Gap | Not claimed; left off the resume and letter |
@@ -28,8 +28,8 @@
 | Develop and monitor budgets and forecasts | Gap / Partial | Berkeley municipal budget dashboards (a portfolio project, not a budget you managed) |
 | Develop, measure, and report on tasks and deliverables | Partial | Minthril alert systems and dashboards; measured results (90%) |
 | Partner with Electric org, vendors, external partners | Partial | Client-facing work; no utility or vendor partner work |
-| Identify stakeholders and communicate | Partial | Client communication at Minthril |
-| Develop or implement policies and procedures | Gap | None on profile |
+| Identify stakeholders and communicate | Partial | Client communication at Minthril; NorthCreek volunteers and students (no other stakeholder groups claimed) |
+| Develop or implement policies and procedures | Partial | NorthCreek: detailed event documentation for scalability and repeatability. This is process documentation, not formal policy development, so do not call it policy work |
 | Identify new partners, technologies, delivery channels | Gap / Partial | Technology breadth only (Claude Code, new tools in projects) |
 | Assist PMs with established processes | Met (by design of role) | Entry-level expectation |
 

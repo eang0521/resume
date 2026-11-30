@@ -65,6 +65,7 @@ Use for matching a posting's required methods or "evidence of success in quantit
 - Took and fulfilled orders for 100+ guests per shift
 - Demonstrated leadership and communication in a professional environment
 - Maintained accuracy and speed while managing multiple simultaneous orders during high-volume rush periods
+- Trained new hires in established practices, mentoring fellow employees (per Elijah, Nov 30 2026)
 
 ## Projects (details at elijahang.com/projects)
 - **City of Berkeley Budget Data** — condensed 47,000+ rows of the City of Berkeley's municipal budget (2012–2015) into 7 interactive Tableau dashboards; makes spending easy to browse and compare. Best fit for government, public-sector, finance, and analyst roles.
