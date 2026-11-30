@@ -47,6 +47,12 @@ Use for matching a posting's required methods or "evidence of success in quantit
 - Context: started with a small hand-entered dataset (15 homes from Redfin) to build and test pipelines, then a simple model.
 - Continued after the internship as the Bay Area home price model: predictive model using 9,000+ homes and 18 features, explaining more than 87% of the variance in home prices in select Bay Area cities (per Elijah, Oct 2026). Unconfirmed: whether measured on held-out data, and whether any of the 9,000 are synthetic. Used only on the PG&E resume, framed as an internship project continued afterward; no data source named.
 
+### NorthCreek Church — Junior High Resident (Sep 2023 – Sep 2024) (per Elijah, Nov 30 2026)
+- Managed a team of 30+ volunteers leading a youth group of 150+ students
+- Organized youth events with detailed documentation to maximize scalability and repeatability
+- Trained students to lead sub-teams within the group, including music, A/V, and welcoming teams
+- Hours/week and location not specified, so do not state them. Strongest evidence for team leadership, program/event organization, and process documentation (e.g. program manager roles).
+
 ### Awe & Reverence — Software Apprentice (Jun 2023 – Aug 2023, 20 hrs/week)
 - Built full-stack websites using React, MySQL, and other common tools
 - Partnered directly with the founder to scope, build, and ship features on tight timelines
@@ -80,7 +86,7 @@ Use for matching a posting's required methods or "evidence of success in quantit
 - SAS, psychometrics / item or test analysis, C#, Java
 - Cloud platforms (AWS/GCP/Azure), Airflow, dbt, Spark, Docker
 - SharePoint, Access
-- Any full-time employment; roles other than Minthril (independent consulting) are internships, apprenticeships, or part-time
+- Any full-time employment; roles other than Minthril (independent consulting) are internships, apprenticeships, a church residency (NorthCreek), or part-time
 
 ## Do NOT use
 - **Exception (Elijah's decision, Oct 2026):** the PG&E resume and letter use the home price model (87% of variance, 9,000+ homes, 18 features), framed as a continuation of the Data Detectives internship. Do not name Realtor.com or say "scraped", and do not reuse elsewhere without asking.
