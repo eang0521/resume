@@ -32,7 +32,8 @@ Use for matching a posting's required methods or "evidence of success in quantit
 
 ## Experience
 
-### Minthril — Business Analyst (Part-Time) (Sep 2026 – Present)
+### Minthril — Business Analyst (Sep 2026 – Present)
+- Title on resumes: "Business Analyst" with no "(Part-Time)" label (Elijah's decision, Nov 30 2026). The engagement is still part-time, so never call it full-time and answer honestly if asked.
 - Part-time, temporary engagement (10 hrs/week) with one client
 - Company (per Elijah, Nov 25 2026): supply chain analytics startup using AI to maximize hidden savings for mid-market manufacturers. Describes Minthril, not something Elijah built; do not claim he built AI.
 - Provided supply chain consulting services for a large manufacturing company
