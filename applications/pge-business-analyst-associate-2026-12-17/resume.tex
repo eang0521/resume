@@ -1,0 +1,90 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[top=0.45in,bottom=0.45in,left=0.65in,right=0.65in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontspec}
+
+\definecolor{accent}{HTML}{2774AE}
+
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent}
+
+\setmainfont{Arial}
+\pagestyle{empty}
+
+\titleformat{\section}{\normalfont\fontsize{12}{14}\bfseries\scshape\color{black}}{}{0em}{}[\vspace{0pt}\color{accent}{\titlerule[2pt]}\vspace{2pt}]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+
+\newcommand{\entry}[3]{%
+  \noindent\begin{minipage}[t]{0.72\textwidth}\raggedright\textbf{#1}\end{minipage}%
+  \hfill\begin{minipage}[t]{0.26\textwidth}\raggedleft\small\color{gray}#2\end{minipage}\\
+  \textit{#3}\par\vspace{2pt}
+}
+
+\newcommand{\entryhl}[3]{%
+  \noindent\begin{minipage}[t]{0.72\textwidth}\raggedright\textbf{\color{accent}#1}\end{minipage}%
+  \hfill\begin{minipage}[t]{0.26\textwidth}\raggedleft\small\color{gray}#2\end{minipage}\\
+  \textit{#3}\par\vspace{2pt}
+}
+
+\setlist[itemize]{leftmargin=16pt, itemsep=0pt, topsep=1pt}
+
+\begin{document}
+
+\input{../../partials/contact}
+
+\vspace{4pt}
+
+\noindent\small\textit{Statistics \& Data Science graduate who builds Excel and Tableau dashboards, works directly with clients, and documents repeatable processes.}\par\normalsize
+
+\section*{Education}
+\entry{University of California, Los Angeles}{Sep 2024 -- Mar 2026}{Bachelor of Science, Statistics \& Data Science --- GPA 3.6}
+\small Relevant coursework: Linear Models, Statistical Models and Data Mining, Design and Analysis of Experiments, Statistical Models in Finance, Monte Carlo Methods
+
+\section*{Experience}
+
+\entryhl{Minthril}{Sep 2026 -- Present}{Business Analyst}
+\begin{itemize}
+  \item Supply chain analytics startup using AI to maximize hidden savings for mid-market manufacturers
+  \item Streamlined production plans for a fast-growing business unit to cut processing time by 90\%
+  \item Built alert systems to identify critical material shortages
+\end{itemize}
+
+\entryhl{Data Detectives}{Jun 2025 -- Aug 2025}{Data Analytics Intern}
+\begin{itemize}
+  \item Built automated Python pipelines to ingest, clean, validate, and transform Bay Area housing data from multiple sources
+  \item Trained a random forest regression model on the cleaned data to predict home values, using synthetic data to augment training
+\end{itemize}
+
+\entry{NorthCreek Church}{Sep 2023 -- Sep 2024}{Junior High Resident}
+\begin{itemize}
+  \item Managed a team of 30+ volunteers leading a youth group of 150+ students
+  \item Organized youth events with detailed documentation to maximize scalability and repeatability
+  \item Trained students to lead sub-teams within the group, including music, A/V, and welcoming teams
+\end{itemize}
+
+\entry{Awe \& Reverence}{Jun 2023 -- Aug 2023}{Software Apprentice}
+\begin{itemize}
+  \item Partnered directly with the founder to scope, build, and ship website features on tight timelines
+\end{itemize}
+
+\entry{Rooted Software --- Concord, CA (Hybrid)}{May 2022 -- Aug 2022}{Information Technology Intern}
+\begin{itemize}
+  \item Developed React Native mobile apps for a church with 1,000+ members and configured hardware for a K-8 school with 400+ students
+\end{itemize}
+
+\section*{Projects}
+
+\entryhl{City of Berkeley Budget Data}{Tableau}{Interactive dashboards on 2012--2015 municipal budget data}
+\begin{itemize}
+  \item Started with 47,000+ rows of municipal budget data that were hard to browse and compare
+  \item Built 7 interactive Tableau dashboards that report budget and spending data to a general audience
+\end{itemize}
+
+\noindent\textbf{NBA Game Simulator} --- Built a Python pipeline that processes real NBA player and team stats spanning the last 40 seasons to drive a dice-based basketball simulation, producing play-by-play logs, box scores, and season standings.
+
+\section*{Skills}
+\textbf{Skills:} Microsoft Excel (Pivot Tables, VBA Macros, Dashboards), Tableau, SQL, Python, R, Word, PowerPoint, Copilot, Data Cleaning \& Validation, Statistical Analysis, Data Visualization, Process Documentation, Written \& Verbal Communication, Team Leadership, Git/GitHub
+
+\end{document}
